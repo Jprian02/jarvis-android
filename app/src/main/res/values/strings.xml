@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Jarvis</string>
+    <string name="a11y_description">Lets Jarvis control your screen when you ask: tap, scroll, swipe, type, go back or home, open notifications, take screenshots, read the screen aloud and describe it with Vision. Jarvis only looks at the screen when you give a command, never types into password boxes, and does not touch banking or payment apps.</string>
+</resources>

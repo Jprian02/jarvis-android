@@ -1,0 +1,18 @@
+.gradle/
+.idea/
+.kotlin/
+build/
+local.properties
+*.apk
+*.aab
+*.jks
+*.keystore
+*.idsig
+.DS_Store
+
+# Downloaded by the build (see app/voice.gradle.kts)
+.voice/
+app/src/main/jniLibs/
+app/src/main/assets/model-en-us/
+app/src/main/assets/hd/*.onnx
+app/src/main/assets/hd/tokens.txt
