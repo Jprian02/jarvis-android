@@ -8,3 +8,4 @@
 | Vosk and `vosk-model-small-en-us-0.15` | Apache 2.0 | https://alphacephei.com/vosk |
 | JNA | Apache 2.0 or LGPL 2.1 | https://github.com/java-native-access/jna |
 | Kotlin standard library | Apache 2.0 | https://kotlinlang.org |
+| Test recordings in `app/src/androidTest/assets` | Made with Piper (`en_GB-vctk-medium`), from the VCTK corpus, CC BY 4.0 | https://github.com/rhasspy/piper |

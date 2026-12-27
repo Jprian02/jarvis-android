@@ -19,6 +19,7 @@ android {
         versionCode = 14
         versionName = "5.0"
         // Every Android phone and tablet, plus the emulator.
+        testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         ndk { abiFilters += listOf("arm64-v8a", "armeabi-v7a", "x86_64") }
     }
 
@@ -53,4 +54,7 @@ dependencies {
     // The quick offline engine: the "Jarvis" wake word and short commands
     implementation("com.alphacephei:vosk-android:0.3.47@aar")
     implementation("net.java.dev.jna:jna:5.13.0@aar")
+
+    androidTestImplementation("androidx.test:runner:1.6.2")
+    androidTestImplementation("androidx.test.ext:junit:1.2.1")
 }
