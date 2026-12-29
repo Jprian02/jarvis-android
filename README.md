@@ -88,7 +88,7 @@ The first build downloads the voice engines and models, about 450 MB, from their
 - English only, tuned for Indian accents.
 - Android doesn't let apps flip Wi-Fi or Bluetooth directly, so Jarvis taps the switch in quick settings. Phone makers name these differently, so it may miss on some.
 - Some phones close background apps to save battery. Allow "Keep running" in Setup.
-- "Laptop" commands need a companion program that isn't in this repository.
+- "Laptop" commands need [Jarvis for Windows](https://github.com/Jprian02/jarvis-laptop) running on the laptop, on the same Wi-Fi.
 
 ## Licence
 
